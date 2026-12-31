@@ -10,8 +10,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/periskopos/periskopos/actions/workflows/checks.yml"><img alt="Checks" src="https://github.com/periskopos/periskopos/actions/workflows/checks.yml/badge.svg"></a>
-  <a href="https://github.com/periskopos/periskopos/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/periskopos/periskopos?label=release"></a>
+  <a href="https://github.com/studiotuby/periskopos/actions/workflows/checks.yml"><img alt="Checks" src="https://github.com/studiotuby/periskopos/actions/workflows/checks.yml/badge.svg"></a>
+  <a href="https://github.com/studiotuby/periskopos/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/studiotuby/periskopos?label=release"></a>
   <a href="LICENSE"><img alt="Licence: Apache 2.0" src="https://img.shields.io/badge/licence-Apache%202.0-blue.svg"></a>
   <img alt="Windows, macOS and Linux" src="https://img.shields.io/badge/platforms-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey">
   <a href="https://m8ven.ai/mcp/periskopos-periskopos-16o2i0?s=readme"><img alt="M8ven Score" src="https://m8ven.ai/badge/mcp/periskopos-periskopos-16o2i0?v=9621df61b8daec6a5e573d369c402310"></a>
@@ -20,8 +20,8 @@
 <p align="center">
   <a href="https://periskopos.com"><strong>Website</strong></a> ·
   <a href="https://periskopos.com/docs/"><strong>Docs</strong></a> ·
-  <a href="https://github.com/periskopos/periskopos/releases/latest"><strong>Download</strong></a> ·
-  <a href="https://github.com/periskopos/periskopos/discussions"><strong>Discussions</strong></a>
+  <a href="https://github.com/studiotuby/periskopos/releases/latest"><strong>Download</strong></a> ·
+  <a href="https://github.com/studiotuby/periskopos/discussions"><strong>Discussions</strong></a>
 </p>
 
 <p align="center">
@@ -86,7 +86,7 @@ each one. New providers are welcome: see [CONTRIBUTING.md](CONTRIBUTING.md).
 ## Install
 
 Download the latest installer from
-[Releases](https://github.com/periskopos/periskopos/releases/latest). The
+[Releases](https://github.com/studiotuby/periskopos/releases/latest). The
 installed app keeps itself up to date.
 
 - **Windows:** `Periskopos-Setup-<version>-x64.exe`. The installer is
@@ -152,7 +152,7 @@ Needs [Node.js](https://nodejs.org) 24 or newer. Nothing else is installed
 system-wide.
 
 ```bash
-git clone https://github.com/periskopos/periskopos.git
+git clone https://github.com/studiotuby/periskopos.git
 cd periskopos
 npm install
 npm run dev

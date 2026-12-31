@@ -99,7 +99,7 @@ export function aboutSection(about: About | undefined) {
         about?.dataDir && [h("dt", { class: "label" }, "Data"), h("dd", { class: "mono meta" }, about.dataDir)],
         about?.keysFile && [h("dt", { class: "label" }, "Keys"), h("dd", { class: "mono meta" }, about.keysFile)],
       ),
-      h("p", { class: "secondary" }, ext("https://periskopos.com/docs/", "Docs"), " · ", ext("https://periskopos.com/docs/changelog/", "What's new"), " · ", ext("https://periskopos.com/privacy/", "Privacy"), " · ", ext("https://github.com/periskopos/periskopos", "Source")),
+      h("p", { class: "secondary" }, ext("https://periskopos.com/docs/", "Docs"), " · ", ext("https://periskopos.com/docs/changelog/", "What's new"), " · ", ext("https://periskopos.com/privacy/", "Privacy"), " · ", ext("https://github.com/studiotuby/periskopos", "Source")),
       h(
         "div",
         { class: "actions" },

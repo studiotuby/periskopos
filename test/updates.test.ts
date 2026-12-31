@@ -51,7 +51,7 @@ describe("where updates come from", () => {
     assert.ok(pkg.dependencies["@modelcontextprotocol/sdk"], "and what it runs on");
     // Apache-2.0 asks for both with every copy handed out.
     for (const f of ["LICENSE", "NOTICE"]) assert.ok((pkg as unknown as { build: { files: string[] } }).build.files.includes(f), `the installer ships ${f}`);
-    assert.equal(releasePage("0.2.0"), "https://github.com/periskopos/periskopos/releases/tag/v0.2.0");
+    assert.equal(releasePage("0.2.0"), "https://github.com/studiotuby/periskopos/releases/tag/v0.2.0");
   });
 });
 

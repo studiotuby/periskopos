@@ -11,7 +11,7 @@ import type { UpdateState } from "../shared/desktop.ts";
 // too: a private repo or a fork needs it, and it lifts GitHub's limit on
 // requests without one. Nothing is built into the installer.
 
-export const RELEASES = { owner: "periskopos", repo: "periskopos" } as const;
+export const RELEASES = { owner: "studiotuby", repo: "periskopos" } as const;
 export const UPDATE_TOKEN_VAR = "PERISKOPOS_UPDATE_TOKEN";
 
 export const FIRST_CHECK_AFTER_MS = 30_000;

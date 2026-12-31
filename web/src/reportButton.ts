@@ -6,7 +6,7 @@ import { sendWorldPerf } from "./views/world/perf.ts";
 // opens the bug form, the same as Help → Report an issue. Nothing is sent by itself:
 // the person sees the form and everything pasted into it before submitting.
 
-export const BUG_FORM_URL = "https://github.com/periskopos/periskopos/issues/new?template=bug_report.yml";
+export const BUG_FORM_URL = "https://github.com/studiotuby/periskopos/issues/new?template=bug_report.yml";
 
 // Copy first: a window that's lost focus to the form can't write to the clipboard.
 export async function reportIssue(open: (url: string) => void = (url) => void window.open(url, "_blank", "noopener")): Promise<void> {

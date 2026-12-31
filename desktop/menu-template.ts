@@ -14,7 +14,7 @@ export type MenuContext = {
 };
 
 export const DOCS_URL = "https://periskopos.com/docs/";
-export const ISSUES_URL = "https://github.com/periskopos/periskopos/issues";
+export const ISSUES_URL = "https://github.com/studiotuby/periskopos/issues";
 
 export function buildMenuTemplate(context: MenuContext, run: (command: MenuCommand) => void): MenuItemConstructorOptions[] {
   const isMac = context.platform === "darwin";

@@ -1,8 +1,16 @@
 # Changelog
 
 Each release's notes, generated from its commits, are on
-[GitHub Releases](https://github.com/periskopos/periskopos/releases). This
+[GitHub Releases](https://github.com/studiotuby/periskopos/releases). This
 file records the larger steps.
+
+## Next release
+
+- **New home on GitHub:** the source, releases and discussions are now at
+  [studiotuby/periskopos](https://github.com/studiotuby/periskopos), and the app looks for
+  its updates there.
+- **Security:** the `ws` library is past its memory-exhaustion advisory
+  (GHSA-37g9-w4hg-h9qr).
 
 ## 0.5.5 (2026-11-28)
 

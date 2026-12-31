@@ -27,7 +27,7 @@ without it. (The Mac build's minutes count ten times against a private
 repo's free Actions minutes.)
 
 The draft is the approval step. Installed copies never see a draft, so open
-it under [Releases](https://github.com/periskopos/periskopos/releases),
+it under [Releases](https://github.com/studiotuby/periskopos/releases),
 check the files and the notes (download and run the installer if the
 change is risky), then click **Publish release**. Within 6 hours every
 installed copy has it. A wrong tag is undone by deleting the draft and the
