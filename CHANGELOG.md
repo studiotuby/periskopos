@@ -4,6 +4,10 @@ Each release's notes, generated from its commits, are on
 [GitHub Releases](https://github.com/studiotuby/periskopos/releases). This
 file records the larger steps.
 
+## Next release
+
+- The README no longer shows the M8ven trust badge.
+
 ## 0.5.6 (2026-12-31)
 
 - **New home on GitHub:** the source, releases and discussions are now at
